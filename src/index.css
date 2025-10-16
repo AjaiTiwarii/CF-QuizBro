@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+}
+
+
+/* small helper for glass effect */
+.glass {
+  @apply bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl shadow-2xl;
+}
